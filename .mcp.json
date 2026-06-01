@@ -6,7 +6,7 @@
 			"args": [
 				"mcp-server-sqlite",
 				"--db-path",
-				"${workspaceFolder}/backend/data/keepwarm.db"
+				"/Users/oscar/Projects/keepwarm/backend/data/keepwarm.db"
 			]
 		}
 	}
