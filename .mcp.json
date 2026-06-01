@@ -1,0 +1,13 @@
+{
+	"mcpServers": {
+		"sqlite": {
+			"type": "stdio",
+			"command": "uvx",
+			"args": [
+				"mcp-server-sqlite",
+				"--db-path",
+				"${workspaceFolder}/backend/data/keepwarm.db"
+			]
+		}
+	}
+}
